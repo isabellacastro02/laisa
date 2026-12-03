@@ -1,0 +1,12 @@
+const express = require('express');
+const router = express.Router();
+const controller = require('../controllers/produtoController');
+const adminAuth = require('../middleware/adminAuth');
+router.post('/admin/login', adminAuth.login);
+router.get('/', controller.healthCheck);
+router.get('/produtos', controller.listar);
+router.get('/produtos/:id', controller.buscarPorId);
+router.post('/produtos', adminAuth.proteger, controller.criar);
+router.put('/produtos/:id', adminAuth.proteger, controller.atualizar);
+router.delete('/produtos/:id', adminAuth.proteger, controller.excluir);
+module.exports = router;

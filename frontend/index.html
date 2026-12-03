@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laisa Desapegos | Encontre seu próximo achadinho</title>
+<meta name="description" content="Catálogo de desapegos: roupas, calçados e brinquedos.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topo"><div class="marca"><span class="marca-simbolo">Laisa</span><div><strong>Laisa DESAPEGOS</strong><small>Peças especiais esperando um novo lar</small></div></div>
+<button class="admin-toggle" id="admin-toggle">Área administrativa</button></header>
+<main>
+<section class="hero"><p class="sobretitulo">GARIMPOS COM CARINHO</p><h1>Seu próximo achadinho<br><em>pode estar aqui.</em></h1><p>Confira as peças disponíveis e encontre algo que combine com você.</p></section>
+<section class="barra"><input id="busca" type="search" placeholder="Buscar produto..."><select id="filtro-categoria"><option value="">Todas as categorias</option><option>Roupas</option><option>Calçados</option><option>Bolsas</option><option>Brinquedos</option><option>Outros</option></select><select id="filtro-status"><option value="disponivel">Disponíveis</option><option value="">Todos os produtos</option><option value="vendido">Vendidos</option></select></section>
+<div id="aviso" class="aviso" hidden></div>
+<section id="catalogo" class="catalogo"><p class="carregando">Carregando produtos...</p></section>
+<section id="painel" class="painel" hidden><div class="painel-topo"><div><p class="sobretitulo">GERENCIAMENTO</p><h2>Painel administrativo</h2></div><button id="novo-produto" class="botao">+ Cadastrar produto</button></div><div id="lista-admin"></div></section>
+</main>
+<footer><strong>Laisa DESAPEGOS</strong><p>Um novo destino para peças especiais.</p><p><a href="https://wa.me/5519992926774" target="_blank" rel="noopener" style="color:inherit">Fale com a gente pelo WhatsApp</a></p></footer>
+<div class="modal-fundo" id="modal" hidden><form id="form-produto" class="modal"><div class="modal-topo"><h2 id="modal-titulo">Novo produto</h2><button type="button" id="fechar-modal" class="fechar">×</button></div>
+<input type="hidden" id="produto-id"><label>Nome do produto<input id="nome" required minlength="2" placeholder="Ex.: Vestido floral"></label>
+<div class="duas-colunas"><label>Preço (R$)<input id="preco" required type="number" min="0.01" step="0.01" placeholder="59,90"></label><label>Categoria<select id="categoria"><option>Roupas</option><option>Calçados</option><option>Bolsas</option><option>Brinquedos</option><option>Outros</option></select></label></div>
+<label>Descrição<textarea id="descricao" rows="3" placeholder="Detalhes, tamanho, estado da peça..."></textarea></label>
+<label>Foto do produto<input id="foto-arquivo" type="file" accept="image/png,image/jpeg,image/webp,image/gif" required></label><small class="ajuda-foto">Selecione uma imagem do seu computador (JPG, PNG ou WEBP).</small>
+<label>Status<select id="status"><option value="disponivel">Disponível</option><option value="vendido">Vendido</option></select></label>
+<div class="modal-acoes"><button type="button" id="cancelar" class="botao secundario">Cancelar</button><button class="botao" type="submit">Salvar produto</button></div><p id="erro-form" class="erro"></p></form></div>
+<div id="toast" class="toast" role="status"></div>
+<script src="js/script.js"></script>
+</body></html>

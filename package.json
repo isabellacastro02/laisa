@@ -1,0 +1,8 @@
+{
+  "name": "laisa-desapegos",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node backend/src/server.js",
+    "dev": "node --watch backend/src/server.js"
+  }
+}

@@ -1,4 +1,3 @@
-// Ponto de entrada Serverless para deploy na Vercel
-const app = require('../src/app');
+const app = require('../backend/src/app');
 
 module.exports = app;
